@@ -1,1 +1,2 @@
-Welcome to the music-metadata wiki!
+
+* [[Tag Mapping]]
