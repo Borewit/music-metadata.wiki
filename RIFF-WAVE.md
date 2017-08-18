@@ -6,7 +6,7 @@ Looks like there are two options (which can be combined):
 
 There is also some inconsistency in storing the ID3v2.3 chunk, some application use 'id3 ', others use 'ID3 '. This is how some applications handle the RIFF/WAV metadata:
 
-|                            | Mp3Tag v2.8   | Windows 10 Explorer | Foobar 1.3.14       | Windows 10 Explorer Media Player  |
+|                            | [Mp3Tag](http://www.mp3tag.de/en/) v2.8   | Windows 10 Explorer | [foobar2000](http://www.foobar2000.org/) 1.3.14       | Windows 10 Explorer Media Player  |
 | -------------------------- | ------------- | ------------------- | ------------------- | --------------------------------- |
 | Reads RIFF/LIST-INFO        | ✖             | ✖                   | ✖                   | ✖                                 |
 | Writes RIFF/LIST-INFO      | ✔             | does not write      | ✔                   | does not write                    |
