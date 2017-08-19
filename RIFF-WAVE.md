@@ -19,5 +19,7 @@ Notice that I did not found a single application which was able read from the RI
 
 Useful stuff:
 
-- Small Windows utility to visualize RIFF chunks: [RIFF File Viewer](http://www.menasoft.com/blog/?p=34)
-- [Wiki: RIFF: "Use of the INFO chunk"](https://en.wikipedia.org/wiki/Resource_Interchange_File_Format#Use_of_the_INFO_chunk)
+- Utility to visualize RIFF chunks: [RIFF File Viewer](http://www.menasoft.com/blog/?p=34)
+- [RIFF Tags, RIFF Info Tags](http://owl.phy.queensu.ca/~phil/exiftool/TagNames/RIFF.html#Info)
+- [JEITA CP－3451C, ](http://home.jeita.or.jp/tsc/std-pdf/CP3451C.pdf)
+- [Wiki: RIFF, Use of the INFO chunk](https://en.wikipedia.org/wiki/Resource_Interchange_File_Format#Use_of_the_INFO_chunk)
