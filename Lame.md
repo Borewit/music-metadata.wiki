@@ -17,7 +17,7 @@
   <tr>
     <th>0</th>
     <td colspan="4">revision</td>
-    <td colspan="4">vbr_method</td>
+    <td colspan="4">[[vbr_method|Lame#vbr_method]]</td>
   </tr>
   <tr>
     <th>1</th>
@@ -34,7 +34,7 @@
      <th>4</th>
   </tr>
   <tr>
-       <th>5</th>
+    <th>5</th>
   </tr>
   <tr>
     <th>6</th>
@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <th>11</th>
-    <td colspan="4">encoding_flags</td>
+    <td colspan="4">[[encoding_flags|Lame#encoding_flags]]</td>
     <td colspan="4">ath_type</td>
   </tr>
   <tr>
@@ -124,7 +124,31 @@
   </tr>
 </table>
 
+### `vbr_method`
 
+In case of Lame, the meaning is the following:
+
+| value | VBR method       |
+|-------|------------------|
+| 2     | abr              |
+| 3     | vbr old / vbr rh |
+| 4     | vbr mtrh         |
+| 5     | vbr mt           |
+
+
+### `encoding_flags`
+
+| Flag   | Description               |
+|--------|---------------------------|
+| `000?` | LAME uses `--nspsytune`   | 
+| `00?0` | LAME uses `--nssafejoint` | 
+| `0?00` | This track is `--nogap` continued in a next track, is *true* for all but the last track in a `--nogap` album | 
+| `?000` | This track is the `--nogap` continuation of an earlier one is *true* for all but the first track in a `--nogap` album |
+
+| Flag value | Description |
+|------------|-------------|
+| `0`        | *false*     | 
+| `1`        | *true*      | 
 
 ## References:
 * http://gabriel.mp3-tech.org/mp3infotag.html

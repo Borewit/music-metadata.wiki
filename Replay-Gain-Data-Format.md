@@ -1,5 +1,7 @@
 # Replay Gain Data Format
 
+This page is cloned from: [[http://privatewww.essex.ac.uk/~djmrob/replaygain/rg_data_format.html|https://web.archive.org/web/20020606173946/http://privatewww.essex.ac.uk/~djmrob/replaygain/rg_data_format.html]]
+
 ## What to store
 Three values must be stored.
 
